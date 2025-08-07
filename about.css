@@ -1,0 +1,66 @@
+.thief {
+  color: white;
+  background-color: blueviolet;
+  background-image: url("mmm\ \(1\).jpg");
+}
+body {
+  position: relative;
+}
+.box {
+  width: 800px;
+  /* height: 500px; */
+  /* background-color: red; */
+  background-image: url("https://www.grazacacademy.com/static/media/adeniyi.96d47c6e9f6ad67f46f5.png");
+  background-size: auto;
+  background-repeat: no-repeat;
+  background-position: bottom;
+  border: red 10px solid;
+  border-bottom: green 10px solid;
+  border-top: blue 10px solid;
+  border-right: purple 10px solid;
+  padding: 40px;
+  /* border-radius: 250px; */
+}
+.innerdiv {
+  width: 500px;
+  height: 300px;
+  background-color: yellow;
+  border: black 10px solid;
+  border-radius: 10px;
+  margin: auto5;
+}
+
+.oyin {
+  border-bottom: blue 10px solid;
+  border-top: greenyellow 10px solid;
+  border-right: purple 10px solid;
+  border-radius: 80px;
+}
+body {
+  font-family: roboto;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.5px;
+  color: black;
+}
+.display {
+  border: 2px solid black;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 40px;
+  position: relative;
+}
+.forks {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+}
+.home {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+.begin {
+  position: sticky;
+  top: 15px;
+}
